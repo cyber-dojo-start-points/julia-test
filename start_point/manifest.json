@@ -1,14 +1,14 @@
 {
-  "display_name": "Julia 1.13.4, test",
+  "display_name": "Julia 1.13.5, test",
   "language": [
     "Julia",
-    "1.13.4"
+    "1.13.5"
   ],
   "test_framework": [
     "test",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/julia_test:e843d53@sha256:286f2e5c2db509d1b8c6d0520e13dfccc3bc3b5d4beaf97dcf7480eb4938fa28",
+  "image_name": "ghcr.io/cyber-dojo-languages/julia_test:34408c5@sha256:c8c56712e00ddf55180c7b68300c69f93a883f50159c5983279db41232deca77",
   "visible_filenames": [
     "runtests.jl",
     "Hiker.jl",
